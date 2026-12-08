@@ -21,7 +21,9 @@
 	<key>CFBundleVersion</key>
 	<string>1</string>
 	<key>GADApplicationIdentifier</key>
-	<string>ca-app-pub-3940256099942544~1458002511</string>
+	<string>ca-app-pub-6673398956846772~1887242717</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
 	<key>NSUserTrackingUsageDescription</key>
 	<string>Cho phép hiển thị quảng cáo phù hợp hơn để duy trì ứng dụng miễn phí. Dữ liệu sức khỏe và thực đơn của bạn tuyệt đối không bao giờ được chia sẻ.</string>
 	<key>SKAdNetworkItems</key>
