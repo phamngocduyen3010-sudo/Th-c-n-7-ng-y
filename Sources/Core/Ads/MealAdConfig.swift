@@ -4,6 +4,8 @@ import Foundation
 struct MealAdConfig: Sendable, Equatable {
     static let officialTestAppID = "ca-app-pub-3940256099942544~1458002511"
     static let officialTestInterstitialUnitID = "ca-app-pub-3940256099942544/4411468910"
+    static let productionAppID = "ca-app-pub-6673398956846772~1887242717"
+    static let productionInterstitialUnitID = "ca-app-pub-6673398956846772/9553621923"
 
     let interstitialUnitID: String
     let triggerThreshold: Int
@@ -26,6 +28,10 @@ struct MealAdConfig: Sendable, Equatable {
                 return trimmed
             }
         }
+        #if DEBUG
         return officialTestInterstitialUnitID
+        #else
+        return productionInterstitialUnitID
+        #endif
     }
 }
